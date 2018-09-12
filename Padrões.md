@@ -1,3 +1,4 @@
+## Estrutura da API
 /produtos/{num} - GET -> busca o produto id 1
 
 /produtos/ - GET -> busca todos os produtos
