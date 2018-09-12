@@ -1,6 +1,6 @@
-cd..
+Abrir o propot do node
 
-cd..
+c:
 
 cd xampp
 
